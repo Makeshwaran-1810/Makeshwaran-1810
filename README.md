@@ -41,10 +41,14 @@ I'm passionate about building modern web applications and continuously improving
 
 ## 📫 Connect With Me
 
-📸 Instagram: https://www.instagram.com/makeshxx_  
-📧 Gmail: makeshwaran1810@gmail.com  
-🐦 X (Twitter): @18Makesh  
-💼 LinkedIn: https://www.linkedin.com/in/makeshwaran-n-78a506373  
+---
+
+## 🌐 Connect With Me
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/makeshxx_)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:makeshwaran1810@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/18Makesh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/makeshwaran-n-78a506373)
 
 ---
 

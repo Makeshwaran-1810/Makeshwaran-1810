@@ -39,10 +39,6 @@ I'm passionate about building modern web applications and continuously improving
 
 ---
 
-## 📫 Connect With Me
-
----
-
 ## 🌐 Connect With Me
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/makeshxx_)

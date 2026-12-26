@@ -3,61 +3,62 @@
 <h3 align="center">💻 Full Stack Developer | 🎓 B.Tech CSE (AI & ML) Student | 🤖 AI & ML Enthusiast</h3>
 
 <p align="center">
-  Building modern web applications and exploring intelligent technologies.
+  Building modern web applications, solving real-world problems, and exploring intelligent technologies.
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering student specializing in **Artificial Intelligence & Machine Learning** 🤖
+I'm a Computer Science and Engineering student specializing in **Artificial Intelligence & Machine Learning**.
 
-I'm a passionate Full Stack Developer interested in building modern, scalable, and user-friendly web applications.
+I'm passionate about developing modern web applications and transforming ideas into practical solutions.
 
 - 🎓 Pursuing B.Tech in CSE (AI & ML).
-- 💻 Completed Full Stack Web Development training.
-- 🚀 Experienced in developing full-stack web applications.
+- 💻 Successfully completed Full Stack Web Development training.
+- 🚀 Experienced in developing full-stack applications.
 - 🌐 Built independent real-world projects.
 - 🤖 Currently exploring Artificial Intelligence and Machine Learning.
 - 💡 Interested in Software Development, Web Technologies, and AI-driven solutions.
-- 🎯 Goal: To become a skilled Software Developer and build impactful technology solutions.
+- 🎯 Aspiring to become a skilled Software Developer.
 
 ---
 
-## 🛠️ Technical Skills
+## 💻 Technical Skills
+
+### 🐍 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java&theme=dark" alt="Programming Languages" />
+</p>
 
 ### 🌐 Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,bootstrap&theme=dark" alt="Frontend Technologies" />
+</p>
 
 ### ⚙️ Backend Development
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi&theme=dark" alt="Backend Technologies" />
+</p>
 
-### 🗄️ Database
+### 🗄️ Databases
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="Databases" />
+</p>
 
-### 🔧 Tools & Technologies
+### 🛠️ Tools & Development Environment
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman&theme=dark" alt="Development Tools" />
+</p>
 
-**Development Environment:** Anti Gravity
-
-### ☕ Programming
-
-![Java](https://img.shields.io/badge/Java-Basic-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+- 🚀 Development Environment: Anti Gravity
+- 🔗 API Development & Integration: REST APIs
+- ☕ Java: Basic Knowledge
 
 ---
 
@@ -65,21 +66,25 @@ I'm a passionate Full Stack Developer interested in building modern, scalable, a
 
 ### 💪 Beast Force – Gym Management System
 
-A full-stack gym management application designed to manage gym operations, customer records, memberships, payments, and administrative activities.
+A full-stack gym management application designed to simplify gym operations, customer management, memberships, payments, and administrative activities.
 
 **Tech Stack:** React, Python, FastAPI, MySQL
 
+🔗 [View GitHub Repository](https://github.com/Makeshwaran-1810/beast-forces-gym-management)
+
 ### 🌿 Sri Sakthi Foods – Real-World Project
 
-An independently developed web application for a food business, focusing on showcasing products and creating a modern digital shopping experience.
+An independently developed web application for a food business, focused on showcasing products and creating a modern digital experience.
 
-**Tech Stack:** React, JavaScript, HTML, CSS
+**Tech Stack:** React, JavaScript, Node.js, FastAPI
 
-### 💻 Personal Portfolio Website
+🌐 **Live Website:** [srisakthifoods.com](https://srisakthifoods.com)
+
+### 💻 Personal Portfolio
 
 A personal portfolio website showcasing my technical skills, projects, and development journey.
 
-**Tech Stack:** HTML, CSS, JavaScript, React
+**Tech Stack:** React, JavaScript, HTML, CSS
 
 ---
 
@@ -89,40 +94,31 @@ A personal portfolio website showcasing my technical skills, projects, and devel
 - Machine Learning (ML)
 - AI-powered Applications
 - Data Science Fundamentals
-- Advanced Software Development
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Makeshwaran-1810&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Makeshwaran-1810&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Makeshwaran-1810&theme=transparent&hide_border=true" alt="GitHub Streak" />
-</p>
+- Intelligent Software Solutions
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/makeshwaran-n-78a506373" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<p align="center">
+  <a href="https://github.com/Makeshwaran-1810">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" alt="GitHub"/>
   </a>
-  <a href="https://www.instagram.com/makeshxx_" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/makeshwaran-n-78a506373" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="38" alt="LinkedIn" />
   </a>
-  <a href="https://x.com/18Makesh" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/makeshxx_">
+    <img src="https://cdn.simpleicons.org/instagram/FFFFFF" width="38" alt="Instagram"/>
   </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/18Makesh">
+    <img src="https://cdn.simpleicons.org/x/FFFFFF" width="38" alt="X"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="mailto:makeshwaran1810@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://cdn.simpleicons.org/gmail/FFFFFF" width="38" alt="Gmail"/>
   </a>
 </p>
 
@@ -135,4 +131,3 @@ A personal portfolio website showcasing my technical skills, projects, and devel
 <p align="center">
   ⭐ Thanks for visiting my profile!
 </p>
-

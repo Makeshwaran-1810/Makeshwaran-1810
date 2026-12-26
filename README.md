@@ -98,6 +98,7 @@ A personal portfolio website showcasing my technical skills, projects, and devel
 
 ---
 
+
 ## 🌐 Connect With Me
 
 <p align="center">
@@ -105,22 +106,27 @@ A personal portfolio website showcasing my technical skills, projects, and devel
     <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" alt="GitHub"/>
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/makeshwaran-n-78a506373" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="38" alt="LinkedIn" />
+
+  <a href="https://www.linkedin.com/in/makeshwaran-n-78a506373">
+    <img src="https://img.icons8.com/color/48/linkedin.png" width="38" height="38" alt="LinkedIn"/>
   </a>
   &nbsp;&nbsp;&nbsp;
+
   <a href="https://www.instagram.com/makeshxx_">
-    <img src="https://cdn.simpleicons.org/instagram/FFFFFF" width="38" alt="Instagram"/>
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="38" alt="Instagram"/>
   </a>
   &nbsp;&nbsp;&nbsp;
+
   <a href="https://x.com/18Makesh">
     <img src="https://cdn.simpleicons.org/x/FFFFFF" width="38" alt="X"/>
   </a>
   &nbsp;&nbsp;&nbsp;
+
   <a href="mailto:makeshwaran1810@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/FFFFFF" width="38" alt="Gmail"/>
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="38" alt="Gmail"/>
   </a>
 </p>
+
 
 ---
 
